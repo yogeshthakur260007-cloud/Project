@@ -1,0 +1,1 @@
+Project Nexus also simplifies daily student tasks. It can provide reminders, organize notes, suggest study schedules, and even track academic progress. By learning from user behavior, the AI becomes more personalized over time, offering recommendations that match each student’s needs and habits.
